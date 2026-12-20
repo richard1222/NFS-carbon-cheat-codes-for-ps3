@@ -1,0 +1,15 @@
+# Need for Speed: Carbon PS3 Cheats (USA BLUS30016)
+
+> Runtime cheat codes for NFS Carbon USA PS3 disc. Active research. Agent entry point: read README.md for full content and credits, AGENTS.md for working rules, and this file for the map. Hardware-test status is only what README/docs explicitly state; never claim untested builds work.
+
+## Start here
+
+- [README.md](README.md): full project description, instructions, status and credits
+- [AGENTS.md](AGENTS.md): rules for scanning/coding agents working in this repo
+- [SOURCES.md](SOURCES.md): repository path
+- [codelists](codelists): repository path
+- [tools](tools): repository path
+
+## Optional
+
+- [GitHub repository](https://github.com/richard1222/NFS-carbon-cheat-codes-for-ps3): source, issues and releases
