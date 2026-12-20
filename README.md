@@ -299,3 +299,7 @@ nothing else would catch it.
 Codes by **jgduff1**. Repackaged here with the region confirmed and the
 verification status recorded. No game data is included or distributed.
 
+## Community
+
+- Discord server: https://discord.gg/kxjXMva2NG
+- Discord: unosdoppleganger
